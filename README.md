@@ -1,4 +1,4 @@
-# fianncial-security-audit
+# financial-security-audit
 
 A lightweight Python application designed to parse application system logs, detect suspicious user activities, and flag potential security threats in financial workflows.
 
